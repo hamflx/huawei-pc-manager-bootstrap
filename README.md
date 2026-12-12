@@ -1,23 +1,5 @@
 # 华为电脑管家安装包启动器
 
----
-
-## Mentium
-
-一个支持**微信操作电脑**（**多设备互通**，支持 **Weixin ClawBot**、微信公众号）、连接数据库、工作调研等工作、生活全能小助手(aka MentiumClaw 😂)。
-
-前往下载：<https://mentium.app>，图形化界面，一键安装。发布：<https://x.com/hamflx/status/2036090507877834763>
-
-典型使用案例：
-
-1. 帮我分析一下生产数据库 token 使用量。
-2. 每天 18:00 调研一下 Weixin ClawBot 对图片、视频、markdown 支持情况，并发送到我的微信。
-3. 微信【关注公众号在公众号发送消息】：把桌面上的截图发给我。
-
-<img width="1500" height="1037" alt="image" src="https://github.com/user-attachments/assets/afac23e3-c5cf-4f9b-9ca3-b96e94798e3d" />
-
----
-
 该仓库用以解决华为电脑管家 V12 无法在非华为电脑上安装的问题。
 
 ## 使用方式
@@ -35,6 +17,12 @@
 ![安装器自动扫描](./docs/images/install.png "安装器自动扫描")
 
 点击“安装”按钮，安装器将启动安装包程序。**注意，安装过程中，安装器将会自动检测华为电脑管家的主程序是否已经安装完毕（即 `C:\Program Files\Huawei\PCManager\PCManager.exe` 该文件已经存在）。如果检测到该文件，则会自动释放补丁文件 `version.dll` 到该目录。**
+
+## 安装报错，或多屏协同连不上？
+
+先看[已有问题](https://github.com/hamflx/huawei-pc-manager-bootstrap/issues)，再按[问题整理卡](./docs/installation-feedback.md)补充两个软件的版本、操作步骤和错误码。无需额外安装软件。请勿公开完整日志或个人信息。
+
+> **可选 · 作者自荐**　经常在 Windows 上遇到安装报错？我在做桌面 AI 助手 [Mentium](https://mentium.app/?utm_source=github&utm_medium=readme&utm_campaign=win_help_01&utm_content=pc_manager)，正在征集这类场景。无需安装或购买。把“卡在哪一步、上次怎么解决”脱敏后发到 [service@mentium.app](mailto:service@mentium.app?subject=MPC-01)，主题写 `MPC-01`。电脑管家问题仍请在本仓库反馈。
 
 ## 从源码构建
 
